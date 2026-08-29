@@ -1,0 +1,6 @@
+{
+  "name": "WhatsGemini AI - Jarvis WhatsApp Assistant (+601137327302)",
+  "description": "Personal AI WhatsApp assistant (Jarvis +601137327302) for Jack Chow: autonomous friend messaging & dinner coordination, Google Calendar syncing, morning agenda briefings, and smart text management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
